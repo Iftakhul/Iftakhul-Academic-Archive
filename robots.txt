@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://iftakhul.github.io/Iftakhul-Academic-Archive/sitemap.xml
